@@ -8,28 +8,28 @@
 <g transform="translate(19 58)">
   <rect width="282" height="80" rx="13" fill="#FFFFFF" stroke="#D9E7DF"/>
   <circle cx="29" cy="30" r="15" fill="#EDF5EF"/>
-  <text x="29" y="35" text-anchor="middle" fill="#176244" font-size="14" font-weight="700">01</text>
+  <g aria-hidden="true" transform="translate(29 30)" fill="none" stroke="#176244" stroke-width="1.55" stroke-linecap="round" stroke-linejoin="round"><path d="M-7-5h14v9H0l-4 3V4h-3z"/><path d="M-3-1h6"/></g>
   <text x="53" y="35" fill="#133324" font-size="22" font-weight="700">接收消息</text>
   <text x="53" y="60" fill="#406151" font-size="17">恢复历史 · 保存提问</text>
 </g>
 <g transform="translate(379 58)">
   <rect width="282" height="80" rx="13" fill="#FFFFFF" stroke="#D9E7DF"/>
   <circle cx="29" cy="30" r="15" fill="#EDF5EF"/>
-  <text x="29" y="35" text-anchor="middle" fill="#176244" font-size="14" font-weight="700">02</text>
+  <g aria-hidden="true" transform="translate(29 30)" fill="none" stroke="#176244" stroke-width="1.55" stroke-linecap="round" stroke-linejoin="round"><path d="m-7-3 7-4 7 4-7 4zM-7 0l7 4 7-4M-7 3l7 4 7-4"/></g>
   <text x="53" y="35" fill="#133324" font-size="22" font-weight="700">组装上下文</text>
   <text x="53" y="60" fill="#406151" font-size="17">会话记忆 · Redis 检索</text>
 </g>
 <g transform="translate(379 180)">
   <rect width="282" height="80" rx="13" fill="#E7F5ED" stroke="#9CCDAD"/>
   <circle cx="29" cy="30" r="15" fill="#16794D"/>
-  <text x="29" y="35" text-anchor="middle" fill="#FFFFFF" font-size="14" font-weight="700">03</text>
+  <g aria-hidden="true" transform="translate(29 30)" fill="none" stroke="#FFFFFF" stroke-width="1.55" stroke-linecap="round" stroke-linejoin="round"><path d="M-8 0h4l2-5 4 10 2-5h4"/></g>
   <text x="53" y="35" fill="#133324" font-size="22" font-weight="700">生成回复</text>
   <text x="53" y="60" fill="#406151" font-size="17">按需调用工具 · SSE 推送</text>
 </g>
 <g transform="translate(19 180)">
   <rect width="282" height="80" rx="13" fill="#FFFFFF" stroke="#D9E7DF"/>
   <circle cx="29" cy="30" r="15" fill="#EDF5EF"/>
-  <text x="29" y="35" text-anchor="middle" fill="#176244" font-size="14" font-weight="700">04</text>
+  <g aria-hidden="true" transform="translate(29 30)" fill="none" stroke="#176244" stroke-width="1.55" stroke-linecap="round" stroke-linejoin="round"><rect x="-7" y="-6" width="14" height="12" rx="2"/><path d="m-3 0 2 2 4-4"/></g>
   <text x="53" y="35" fill="#133324" font-size="22" font-weight="700">保存与收尾</text>
   <text x="53" y="60" fill="#406151" font-size="17">正常完成且未取消才保存</text>
 </g>

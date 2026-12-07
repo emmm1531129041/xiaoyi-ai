@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="680" height="280" viewBox="0 0 680 280" role="img" aria-labelledby="title desc">
+<title id="title">小艺 AI · 一次问答</title>
+<desc id="desc">接收消息，组装上下文，生成并流式返回回复，只保存正常完成并且未取消的回复。</desc>
+<rect x="1" y="1" width="678" height="278" rx="23" fill="#F5FAF7" stroke="#CFE2D6" stroke-width="2"/>
+<g font-family="system-ui, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif">
+<circle cx="23" cy="29" r="4" fill="#209464"/>
+<text x="37" y="35" fill="#174930" font-size="19" font-weight="700">一次问答，四个步骤</text>
+<g transform="translate(19 58)">
+  <rect width="282" height="80" rx="13" fill="#FFFFFF" stroke="#D9E7DF"/>
+  <circle cx="29" cy="30" r="15" fill="#EDF5EF"/>
+  <text x="29" y="35" text-anchor="middle" fill="#176244" font-size="14" font-weight="700">01</text>
+  <text x="53" y="35" fill="#133324" font-size="22" font-weight="700">接收消息</text>
+  <text x="53" y="60" fill="#406151" font-size="17">恢复历史 · 保存提问</text>
+</g>
+<g transform="translate(379 58)">
+  <rect width="282" height="80" rx="13" fill="#FFFFFF" stroke="#D9E7DF"/>
+  <circle cx="29" cy="30" r="15" fill="#EDF5EF"/>
+  <text x="29" y="35" text-anchor="middle" fill="#176244" font-size="14" font-weight="700">02</text>
+  <text x="53" y="35" fill="#133324" font-size="22" font-weight="700">组装上下文</text>
+  <text x="53" y="60" fill="#406151" font-size="17">会话记忆 · Redis 检索</text>
+</g>
+<g transform="translate(379 180)">
+  <rect width="282" height="80" rx="13" fill="#E7F5ED" stroke="#9CCDAD"/>
+  <circle cx="29" cy="30" r="15" fill="#16794D"/>
+  <text x="29" y="35" text-anchor="middle" fill="#FFFFFF" font-size="14" font-weight="700">03</text>
+  <text x="53" y="35" fill="#133324" font-size="22" font-weight="700">生成回复</text>
+  <text x="53" y="60" fill="#406151" font-size="17">按需调用工具 · SSE 推送</text>
+</g>
+<g transform="translate(19 180)">
+  <rect width="282" height="80" rx="13" fill="#FFFFFF" stroke="#D9E7DF"/>
+  <circle cx="29" cy="30" r="15" fill="#EDF5EF"/>
+  <text x="29" y="35" text-anchor="middle" fill="#176244" font-size="14" font-weight="700">04</text>
+  <text x="53" y="35" fill="#133324" font-size="22" font-weight="700">保存与收尾</text>
+  <text x="53" y="60" fill="#406151" font-size="17">正常完成且未取消才保存</text>
+</g>
+</g>
+<g fill="none" stroke="#27855C" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+<path d="M321 98h37m-7-6 7 6-7 6"/>
+<path d="M520 148v22m-6-6 6 6 6-6"/>
+<path d="M358 220h-37m7-6-7 6 7 6"/>
+</g>
+</svg>
